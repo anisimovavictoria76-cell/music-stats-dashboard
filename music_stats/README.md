@@ -5,9 +5,10 @@
 
 ##  Скриншоты
 
-![img.png](img.png)
+<img width="1895" height="902" alt="image" src="https://github.com/user-attachments/assets/fcae8b66-6613-4ac3-a72c-6114bc148111" />
 
-![img_1.png](img_1.png)
+<img width="1898" height="897" alt="image" src="https://github.com/user-attachments/assets/e7e15b44-84df-4470-8d8b-e9a4cb9aed87" />
+
 
 ##  Технологии
 
