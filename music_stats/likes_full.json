@@ -1,0 +1,4312 @@
+[
+  {
+    "id": "458529",
+    "realId": "458529",
+    "title": "Take on Me",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 224920,
+    "fileSize": 0,
+    "r128": {
+      "i": -10.04,
+      "tp": 0.62
+    },
+    "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 218.0,
+      "outStop": 223.0
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 291,
+        "name": "a-ha",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/28589/7d30210e.p.291/%%",
+          "prefix": "7d30210e.p.291/"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 61622,
+        "title": "The Singles: 1984-2004",
+        "metaType": "music",
+        "year": 2010,
+        "releaseDate": "2010-05-03T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/98892/2e55ba2b.a.61622-2/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/98892/2e55ba2b.a.61622-2/%%",
+        "genre": "pop",
+        "trackCount": 19,
+        "likesCount": 8876,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 291,
+            "name": "a-ha",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/28589/7d30210e.p.291/%%",
+              "prefix": "7d30210e.p.291/"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 445702,
+            "name": "Rhino Entertainment Company"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          576334,
+          458529,
+          458543
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/98892/2e55ba2b.a.61622-2/%%",
+    "derivedColors": {
+      "average": "#30301f",
+      "waveText": "#ffffc1",
+      "miniPlayer": "#c5c5a9",
+      "accent": "#adad84"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/98892/2e55ba2b.a.61622-2/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplv3i23quavkg63nhlt/outputs/d296ba9421046d0eb8615562dd4c9b.mp4",
+    "trackSharingFlag": "COVER_ONLY",
+    "playerId": "vplv3i23quavkg63nhlt",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "backgroundVideoId": "vplv3i23quavkg63nhlt"
+  },
+  {
+    "id": "360946",
+    "realId": "360946",
+    "title": "I Kissed a Girl",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 179640,
+    "fileSize": 0,
+    "r128": {
+      "i": -6.52,
+      "tp": 2.13
+    },
+    "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 177.2,
+      "outStop": 178.5
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6856,
+        "name": "Katy Perry",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/16496077/80555b5c.p.6856/%%",
+          "prefix": "80555b5c.p.6856/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/08fc7267.c.963909/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 51196,
+        "title": "I Kissed A Girl (3-Track)",
+        "type": "single",
+        "metaType": "music",
+        "version": "3-Track",
+        "year": 2008,
+        "releaseDate": "2008-08-25T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/28589/15c1e658.a.51196-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/28589/15c1e658.a.51196-1/%%",
+        "genre": "pop",
+        "trackCount": 3,
+        "likesCount": 1021,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6856,
+            "name": "Katy Perry",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/16496077/80555b5c.p.6856/%%",
+              "prefix": "80555b5c.p.6856/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16464214/08fc7267.c.963909/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 449464,
+            "name": "Capitol Music France"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          360946
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/28589/15c1e658.a.51196-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/28589/15c1e658.a.51196-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvk2y43pdz7sgkugtt/outputs/f50d4f2f5eee0e1fceff8ecd970a34.mp4",
+    "trackSharingFlag": "COVER_ONLY",
+    "playerId": "vplvk2y43pdz7sgkugtt",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "backgroundVideoId": "vplvk2y43pdz7sgkugtt",
+    "clipIds": [
+      43591,
+      83309
+    ]
+  },
+  {
+    "id": "108315328",
+    "realId": "108315328",
+    "title": "Need me",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 195200,
+    "fileSize": 0,
+    "r128": {
+      "i": -9.9,
+      "tp": 0.15
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 191.2,
+      "outStop": 195.2
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 4611844,
+        "name": "Miyagi & Эндшпиль",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/16406615/8725acce.p.4611844/%%",
+          "prefix": "8725acce.p.4611844/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20031403/3a9bf689.c.965184/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 23877465,
+        "title": "HATTORI",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2022,
+        "releaseDate": "2022-10-28T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/7548376/56284cfe.a.23877465-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/7548376/56284cfe.a.23877465-1/%%",
+        "genre": "rusrap",
+        "trackCount": 6,
+        "likesCount": 217101,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 4611844,
+            "name": "Miyagi & Эндшпиль",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/16406615/8725acce.p.4611844/%%",
+              "prefix": "8725acce.p.4611844/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20031403/3a9bf689.c.965184/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1001411,
+            "name": "Hajime"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          108315318,
+          108315330
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 5
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/7548376/56284cfe.a.23877465-1/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/7548376/56284cfe.a.23877465-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "42242125",
+    "realId": "42242125",
+    "title": "Don't Cry",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 222800,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.03,
+      "tp": 0.35
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 216.5,
+      "outStop": 221.5
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 4611844,
+        "name": "Miyagi & Эндшпиль",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/16406615/8725acce.p.4611844/%%",
+          "prefix": "8725acce.p.4611844/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20031403/3a9bf689.c.965184/%%"
+        }
+      },
+      {
+        "id": 588511,
+        "name": "Рем Дигга",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/117546/1c226841.p.588511/%%",
+          "prefix": "1c226841.p.588511/"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 5571285,
+        "title": "Hajime, Pt. 3",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2018,
+        "releaseDate": "2018-07-20T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/192707/caee8fe2.a.5571285-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/192707/caee8fe2.a.5571285-1/%%",
+        "genre": "rusrap",
+        "trackCount": 9,
+        "likesCount": 80924,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 4611844,
+            "name": "Miyagi & Эндшпиль",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/16406615/8725acce.p.4611844/%%",
+              "prefix": "8725acce.p.4611844/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20031403/3a9bf689.c.965184/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1001411,
+            "name": "Hajime"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          42242120,
+          42242123
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 6
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/192707/caee8fe2.a.5571285-1/%%",
+    "derivedColors": {
+      "average": "#6e695d",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#bdb9b1",
+      "accent": "#a19c90"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/192707/caee8fe2.a.5571285-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "66744169",
+    "realId": "66744169",
+    "title": "big city blues",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 155570,
+    "fileSize": 0,
+    "r128": {
+      "i": -10.47,
+      "tp": -0.08
+    },
+    "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 153.4,
+      "outStop": 153.6
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 4164896,
+        "name": "Lil Peep",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/10874616/f8628403.p.4164896/%%",
+          "prefix": "f8628403.p.4164896/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20189877/8837a90f.c.959847/%%"
+        }
+      },
+      {
+        "id": 3342376,
+        "name": "Cold Hart",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/143117/4c35efd0.a.8686378-1/%%",
+          "prefix": "4c35efd0.a.8686378-1"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 10910819,
+        "title": "crybaby",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2020,
+        "releaseDate": "2020-06-10T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/2427101/fd4aa380.a.10910819-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/2427101/fd4aa380.a.10910819-1/%%",
+        "genre": "foreignrap",
+        "trackCount": 10,
+        "likesCount": 27280,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 4164896,
+            "name": "Lil Peep",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/10874616/f8628403.p.4164896/%%",
+              "prefix": "f8628403.p.4164896/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20189877/8837a90f.c.959847/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1328841,
+            "name": "AUTNMY"
+          },
+          {
+            "id": 968321,
+            "name": "lil peep"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          66744169,
+          59792503
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 6
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/2427101/fd4aa380.a.10910819-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/2427101/fd4aa380.a.10910819-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "93877652",
+    "realId": "93877652",
+    "title": "GALAXY",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 144820,
+    "fileSize": 0,
+    "r128": {
+      "i": -11.13,
+      "tp": 0.21
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 141.3,
+      "outStop": 142.8
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 5540395,
+        "name": "FLESH",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/2357076/a6e2b235.p.5540395/%%",
+          "prefix": "a6e2b235.p.5540395/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20189877/da6b98b8.c.958948/%%"
+        }
+      },
+      {
+        "id": 1306212,
+        "name": "PINQ",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17740720/13e0be91.p.1306212/%%",
+          "prefix": "13e0be91.p.1306212/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20031403/ea69b247.c.969491/%%"
+        }
+      },
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 18965548,
+        "title": "ТРОП GALAXY",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2021,
+        "releaseDate": "2021-11-19T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/5375761/6ff4279b.a.18965548-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/5375761/6ff4279b.a.18965548-1/%%",
+        "genre": "rusrap",
+        "trackCount": 5,
+        "likesCount": 2009,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 5540395,
+            "name": "FLESH",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/2357076/a6e2b235.p.5540395/%%",
+              "prefix": "a6e2b235.p.5540395/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20189877/da6b98b8.c.958948/%%"
+            }
+          },
+          {
+            "id": 1306212,
+            "name": "PINQ",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17740720/13e0be91.p.1306212/%%",
+              "prefix": "13e0be91.p.1306212/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20031403/ea69b247.c.969491/%%"
+            }
+          }
+        ],
+        "labels": [],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          93877652
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 2
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/5375761/6ff4279b.a.18965548-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/5375761/6ff4279b.a.18965548-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "23793049",
+    "realId": "23793049",
+    "title": "L'amour Toujours",
+    "version": "Small Mix",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 242050,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.71,
+      "tp": 1.55
+    },
+    "fade": {
+      "inStart": 0.4,
+      "inStop": 1.5,
+      "outStart": 235.2,
+      "outStop": 238.2
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 191634,
+        "name": "Gigi D'Agostino",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/16406615/09ac5ee5.a.5415170-2/%%",
+          "prefix": "09ac5ee5.a.5415170-2"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 38074728,
+        "title": "50 Best Trance Hits Ever, Vol. 2",
+        "type": "single",
+        "metaType": "music",
+        "year": 2013,
+        "releaseDate": "2013-03-22T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15134515/a13f3b0a.a.38074728-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15134515/a13f3b0a.a.38074728-1/%%",
+        "genre": "dance",
+        "trackCount": 50,
+        "likesCount": 195,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 171,
+            "name": "сборник",
+            "various": true,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/4467280/4813bd90.a.15748586-1/%%",
+              "prefix": "4813bd90.a.15748586-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 1028009,
+            "name": "Armada Music B.V.Armada"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          34351885,
+          23793049,
+          34143490
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 10
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15134515/a13f3b0a.a.38074728-1/%%",
+    "derivedColors": {
+      "average": "#1a221d",
+      "waveText": "#c1ffd8",
+      "miniPlayer": "#adc1b5",
+      "accent": "#8aa795"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15134515/a13f3b0a.a.38074728-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "35441819",
+    "realId": "35441819",
+    "title": "New Rules",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 209320,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.72,
+      "tp": 1.36
+    },
+    "fade": {
+      "inStart": 0.3,
+      "inStop": 1.5,
+      "outStart": 206.3,
+      "outStop": 208.2
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 3889375,
+        "name": "Dua Lipa",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/10918712/0dfe4834.p.3889375/%%",
+          "prefix": "0dfe4834.p.3889375/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/454d8fca.c.145817/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 36065014,
+        "title": "New Rules",
+        "type": "single",
+        "metaType": "music",
+        "version": "Remixes",
+        "year": 2017,
+        "releaseDate": "2017-05-05T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15018579/8d2e906e.a.36065014-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15018579/8d2e906e.a.36065014-1/%%",
+        "genre": "pop",
+        "trackCount": 7,
+        "likesCount": 53,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 3889375,
+            "name": "Dua Lipa",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/10918712/0dfe4834.p.3889375/%%",
+              "prefix": "0dfe4834.p.3889375/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16464214/454d8fca.c.145817/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 393562,
+            "name": "Warner Music UK"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          35441819,
+          38026979
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15018579/8d2e906e.a.36065014-1/%%",
+    "derivedColors": {
+      "average": "#24300c",
+      "waveText": "#eaffc1",
+      "miniPlayer": "#c5e28c",
+      "accent": "#add65b"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15018579/8d2e906e.a.36065014-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "45307753",
+    "realId": "45307753",
+    "title": "Susanna",
+    "version": "Remastered",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 287100,
+    "fileSize": 0,
+    "r128": {
+      "i": -12.91,
+      "tp": 0.5
+    },
+    "fade": {
+      "inStart": 1.2,
+      "inStop": 1.5,
+      "outStart": 282.6,
+      "outStop": 285.4
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 7257,
+        "name": "Adriano Celentano",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/38044/f3715953.p.7257/%%",
+          "prefix": "f3715953.p.7257/"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 11623021,
+        "title": "Antologia",
+        "metaType": "music",
+        "version": "Remastered",
+        "year": 2020,
+        "releaseDate": "2020-07-31T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/2808981/a8fd4130.a.11623021-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/2808981/a8fd4130.a.11623021-1/%%",
+        "genre": "estrada",
+        "trackCount": 107,
+        "likesCount": 6108,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 7257,
+            "name": "Adriano Celentano",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/38044/f3715953.p.7257/%%",
+              "prefix": "f3715953.p.7257/"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 1808284,
+            "name": "Master Tape"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          45307194,
+          45307741,
+          45307309
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 12
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/2808981/a8fd4130.a.11623021-1/%%",
+    "derivedColors": {
+      "average": "#301b0c",
+      "waveText": "#ffdbc1",
+      "miniPlayer": "#f2ad7c",
+      "accent": "#ec8a45"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/2808981/a8fd4130.a.11623021-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "83832124",
+    "realId": "83832124",
+    "title": "Трап Трап",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 129530,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.95,
+      "tp": -0.18
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 128.0,
+      "outStop": 129.5
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 15813534,
+        "title": "ФИЗИКАЛ ПЭЙН",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2021,
+        "releaseDate": "2021-05-28T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/17649213/08f8de96.a.15813534-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/17649213/08f8de96.a.15813534-1/%%",
+        "genre": "rusrap",
+        "trackCount": 12,
+        "likesCount": 22474,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6988798,
+            "name": "LOVV66",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+              "prefix": "35a73a2b.p.6988798/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 4681441,
+            "name": "Koala Music"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          83832124,
+          83832119,
+          83832115
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 8
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/17649213/08f8de96.a.15813534-1/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/17649213/08f8de96.a.15813534-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "karaoke",
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "46948487",
+    "realId": "46948487",
+    "title": "Пополам",
+    "version": "prod. The Nek",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 125330,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.56,
+      "tp": 0.78
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 123.8,
+      "outStop": 125.0
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 1547500,
+        "name": "Пика",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/15401259/da6fd991.p.1547500/%%",
+          "prefix": "da6fd991.p.1547500/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16154377/61fea1e0.c.155081/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 41955684,
+        "title": "Kilativ",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2018,
+        "releaseDate": "2018-04-05T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/17784780/573ad9c3.a.41955684-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/17784780/573ad9c3.a.41955684-1/%%",
+        "genre": "rusrap",
+        "trackCount": 11,
+        "likesCount": 142,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 1547500,
+            "name": "Пика",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/15401259/da6fd991.p.1547500/%%",
+              "prefix": "da6fd991.p.1547500/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16154377/61fea1e0.c.155081/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 892734,
+            "name": "NVN"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          46948484,
+          46948485,
+          46948487
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 6
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/17784780/573ad9c3.a.41955684-1/%%",
+    "derivedColors": {
+      "average": "#341d14",
+      "waveText": "#ffd3c1",
+      "miniPlayer": "#d5aa99",
+      "accent": "#c4866d"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/17784780/573ad9c3.a.41955684-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "141009236",
+    "realId": "141009236",
+    "title": "International Love",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 227280,
+    "fileSize": 0,
+    "r128": {
+      "i": -6.58,
+      "tp": 1.53
+    },
+    "fade": {
+      "inStart": 0.2,
+      "inStop": 2.0,
+      "outStart": 224.0,
+      "outStop": 226.8
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 2934,
+        "name": "Pitbull",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/5234847/d67d7a78.p.2934/%%",
+          "prefix": "d67d7a78.p.2934/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/17696724/15d606e4.c.959278/%%"
+        }
+      },
+      {
+        "id": 6105,
+        "name": "Chris Brown",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/99892/0c2498fa.p.6105/%%",
+          "prefix": "0c2498fa.p.6105/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16616584/10cf9552.c.963131/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 37413309,
+        "title": "Planet Pit",
+        "metaType": "music",
+        "version": "Deluxe Version",
+        "contentWarning": "explicit",
+        "year": 2011,
+        "releaseDate": "2011-06-17T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15499524/ede4af8a.a.37413309-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15499524/ede4af8a.a.37413309-1/%%",
+        "genre": "pop",
+        "trackCount": 16,
+        "likesCount": 827,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 2934,
+            "name": "Pitbull",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/5234847/d67d7a78.p.2934/%%",
+              "prefix": "d67d7a78.p.2934/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/17696724/15d606e4.c.959278/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 44594,
+            "name": "J Records"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          141009232,
+          141009231,
+          141009230
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 8
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15499524/ede4af8a.a.37413309-1/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15499524/ede4af8a.a.37413309-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "144473976",
+    "realId": "144473976",
+    "title": "всего лишь",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 161580,
+    "fileSize": 0,
+    "r128": {
+      "i": -6.52,
+      "tp": -0.07
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 152.3,
+      "outStop": 157.3
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 38877702,
+        "title": "всего лишь",
+        "type": "single",
+        "metaType": "music",
+        "year": 2025,
+        "releaseDate": "2025-11-07T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/16508792/6152004f.a.38877702-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/16508792/6152004f.a.38877702-1/%%",
+        "genre": "rusrock",
+        "trackCount": 1,
+        "likesCount": 3004,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6988798,
+            "name": "LOVV66",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+              "prefix": "35a73a2b.p.6988798/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 4872025,
+            "name": "Lotus Music"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/16508792/6152004f.a.38877702-1/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/16508792/6152004f.a.38877702-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "clipIds": [
+      590311
+    ]
+  },
+  {
+    "id": "150836151",
+    "realId": "150836151",
+    "title": "НЕПОДХОДЯЩИЙ",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 126850,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.65,
+      "tp": 0.22
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 123.2,
+      "outStop": 124.9
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 7448207,
+        "name": "Молодой Платон",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17722696/1d0e0b4d.p.7448207/%%",
+          "prefix": "1d0e0b4d.p.7448207/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20322863/3d1399c5.c.1043784/%%"
+        }
+      },
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 41829960,
+        "title": "НЕПОДХОДЯЩИЙ",
+        "type": "single",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2026,
+        "releaseDate": "2026-05-08T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/17722696/fe8308c8.a.41829960-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/17722696/fe8308c8.a.41829960-1/%%",
+        "genre": "rusrap",
+        "trackCount": 1,
+        "likesCount": 1575,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 7448207,
+            "name": "Молодой Платон",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17722696/1d0e0b4d.p.7448207/%%",
+              "prefix": "1d0e0b4d.p.7448207/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20322863/3d1399c5.c.1043784/%%"
+            }
+          },
+          {
+            "id": 6988798,
+            "name": "LOVV66",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+              "prefix": "35a73a2b.p.6988798/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 2327567,
+            "name": "Zion Music"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/17722696/fe8308c8.a.41829960-1/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/17722696/fe8308c8.a.41829960-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "61926607",
+    "realId": "61926607",
+    "title": "Одуванчик",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 182300,
+    "fileSize": 0,
+    "r128": {
+      "i": -6.33,
+      "tp": 0.98
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 177.4,
+      "outStop": 182.3
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6125147,
+        "name": "Тима Белорусских",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/14350511/adfa82db.p.6125147/%%",
+          "prefix": "adfa82db.p.6125147/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20189877/b7eae904.c.971460/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 9716672,
+        "title": "Моя кассета — твой первый диск",
+        "metaType": "music",
+        "year": 2020,
+        "releaseDate": "2020-01-31T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+        "genre": "ruspop",
+        "trackCount": 14,
+        "likesCount": 22547,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6125147,
+            "name": "Тима Белорусских",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/14350511/adfa82db.p.6125147/%%",
+              "prefix": "adfa82db.p.6125147/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20189877/b7eae904.c.971460/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1504581,
+            "name": "Kaufman Label"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          61926605,
+          61926606,
+          61926607
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 6
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+    "derivedColors": {
+      "average": "#80a0b0",
+      "waveText": "#c1eaff",
+      "miniPlayer": "#a6bdc8",
+      "accent": "#81a0b0"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15018579/7116c873.a.9716672-2/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "44032369",
+    "realId": "44032369",
+    "title": "Зависай",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 202000,
+    "fileSize": 0,
+    "r128": {
+      "i": -9.93,
+      "tp": 1.03
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 5.0,
+      "outStart": 194.4,
+      "outStop": 196.2
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6290854,
+        "name": "Strange",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/149669/65b1c52b.p.6290854/%%",
+          "prefix": "65b1c52b.p.6290854/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16508792/4a7a9530.c.1002583/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 5887623,
+        "title": "Зависай",
+        "type": "single",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2018,
+        "releaseDate": "2018-08-12T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/113160/58b627fa.a.5887623-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/113160/58b627fa.a.5887623-1/%%",
+        "genre": "rusrap",
+        "trackCount": 1,
+        "likesCount": 12849,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6290854,
+            "name": "Strange",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/149669/65b1c52b.p.6290854/%%",
+              "prefix": "65b1c52b.p.6290854/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16508792/4a7a9530.c.1002583/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 35880,
+            "name": "Союз Мьюзик"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/113160/58b627fa.a.5887623-1/%%",
+    "derivedColors": {
+      "average": "#231e79",
+      "waveText": "#c5c1ff",
+      "miniPlayer": "#7f77f7",
+      "accent": "#483df4"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/113160/58b627fa.a.5887623-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvfn5r3vuoa7d3xhli/outputs/85f1802e84c678aee89eb410aa3fbe.mp4",
+    "trackSharingFlag": "COVER_ONLY",
+    "playerId": "vplvfn5r3vuoa7d3xhli",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "karaoke",
+      "smart_preview"
+    ],
+    "backgroundVideoId": "vplvfn5r3vuoa7d3xhli",
+    "clipIds": [
+      460384,
+      41869
+    ]
+  },
+  {
+    "id": "75478477",
+    "realId": "75478477",
+    "title": "All the Time",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 218820,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.73,
+      "tp": 0.8
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 3.0,
+      "outStart": 214.5,
+      "outStop": 216.7
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6774682,
+        "name": "Miyagi & Andy Panda",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/16469857/70903ad0.p.6774682/%%",
+          "prefix": "70903ad0.p.6774682/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/17655650/a554a80b.c.965385/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 13260669,
+        "title": "All the Time",
+        "type": "single",
+        "metaType": "music",
+        "year": 2020,
+        "releaseDate": "2020-12-25T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/1781407/5224747f.a.13260669-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/1781407/5224747f.a.13260669-1/%%",
+        "genre": "rusrap",
+        "trackCount": 1,
+        "likesCount": 9355,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6774682,
+            "name": "Miyagi & Andy Panda",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/16469857/70903ad0.p.6774682/%%",
+              "prefix": "70903ad0.p.6774682/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/17655650/a554a80b.c.965385/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1001411,
+            "name": "Hajime"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/1781407/5224747f.a.13260669-1/%%",
+    "derivedColors": {
+      "average": "#23818c",
+      "waveText": "#c1f8ff",
+      "miniPlayer": "#7de5f2",
+      "accent": "#45d9ec"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/1781407/5224747f.a.13260669-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "116040498",
+    "realId": "116040498",
+    "title": "До Луны",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 160830,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.95,
+      "tp": -0.41
+    },
+    "fade": {
+      "inStart": 0.4,
+      "inStop": 1.5,
+      "outStart": 151.4,
+      "outStop": 156.4
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 3204498,
+        "name": "SHAMI",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/10930741/ec29ba57.p.3204498/%%",
+          "prefix": "ec29ba57.p.3204498/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/20113429/09c523c9.c.999800/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 26813142,
+        "title": "До Луны",
+        "type": "single",
+        "metaType": "music",
+        "year": 2023,
+        "releaseDate": "2023-08-10T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/9837405/e7ab23fe.a.26813142-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/9837405/e7ab23fe.a.26813142-1/%%",
+        "genre": "ruspop",
+        "trackCount": 1,
+        "likesCount": 732,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 3204498,
+            "name": "SHAMI",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/10930741/ec29ba57.p.3204498/%%",
+              "prefix": "ec29ba57.p.3204498/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/20113429/09c523c9.c.999800/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 851607,
+            "name": "Make It Music"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/9837405/e7ab23fe.a.26813142-1/%%",
+    "derivedColors": {
+      "average": "#0f2030",
+      "waveText": "#c1e0ff",
+      "miniPlayer": "#93b7db",
+      "accent": "#6699cb"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/9837405/e7ab23fe.a.26813142-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplvxgbuwhkvr3h3yy54/outputs/724d373328fb6b1ab7faaac33dab40.mp4",
+    "trackSharingFlag": "COVER_ONLY",
+    "playerId": "vplvxgbuwhkvr3h3yy54",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "karaoke",
+      "smart_preview"
+    ],
+    "backgroundVideoId": "vplvxgbuwhkvr3h3yy54",
+    "clipIds": [
+      454472
+    ]
+  },
+  {
+    "id": "132304802",
+    "realId": "132304802",
+    "title": "Движения",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 129910,
+    "fileSize": 0,
+    "r128": {
+      "i": -10.71,
+      "tp": -0.27
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 126.7,
+      "outStop": 129.2
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 33838686,
+        "title": "SNIPER 66",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2024,
+        "releaseDate": "2024-11-01T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/17740720/4d73acfb.a.33838686-2/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/17740720/4d73acfb.a.33838686-2/%%",
+        "genre": "rusrap",
+        "trackCount": 9,
+        "likesCount": 17136,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6988798,
+            "name": "LOVV66",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+              "prefix": "35a73a2b.p.6988798/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 4872025,
+            "name": "Lotus Music"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          132488237,
+          132488232
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/17740720/4d73acfb.a.33838686-2/%%",
+    "derivedColors": {
+      "average": "#1e1e1e",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/17740720/4d73acfb.a.33838686-2/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "backgroundVideoUri": "https://runtime.strm.yandex.ru/videos/vplv4xsflcspzvyhqdk3/outputs/6e89074466f60fe76a93ad44886136.mp4",
+    "trackSharingFlag": "COVER_ONLY",
+    "playerId": "vplv4xsflcspzvyhqdk3",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "backgroundVideoId": "vplv4xsflcspzvyhqdk3"
+  },
+  {
+    "id": "24759905",
+    "realId": "24759905",
+    "title": "Tag, You're It",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 189020,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.11,
+      "tp": 0.84
+    },
+    "fade": {
+      "inStart": 0.3,
+      "inStop": 5.0,
+      "outStart": 187.5,
+      "outStop": 188.6
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 2952500,
+        "name": "Melanie Martinez",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+          "prefix": "d24ea7ff.p.2952500/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 2899652,
+        "title": "Cry Baby",
+        "metaType": "music",
+        "version": "Deluxe Edition",
+        "contentWarning": "explicit",
+        "year": 2015,
+        "releaseDate": "2015-08-14T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+        "genre": "pop",
+        "trackCount": 16,
+        "likesCount": 31434,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 2952500,
+            "name": "Melanie Martinez",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+              "prefix": "d24ea7ff.p.2952500/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 31588,
+            "name": "Atlantic Recording Corporation"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          24759912,
+          24759905,
+          24759907
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 9
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+    "derivedColors": {
+      "average": "#a48da4",
+      "waveText": "#fec1ff",
+      "miniPlayer": "#bfafbf",
+      "accent": "#a48da4"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "24759912",
+    "realId": "24759912",
+    "title": "Cake",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 199680,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.57,
+      "tp": 1.37
+    },
+    "fade": {
+      "inStart": 1.1,
+      "inStop": 6.1,
+      "outStart": 189.7,
+      "outStop": 193.6
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 2952500,
+        "name": "Melanie Martinez",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+          "prefix": "d24ea7ff.p.2952500/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 2899652,
+        "title": "Cry Baby",
+        "metaType": "music",
+        "version": "Deluxe Edition",
+        "contentWarning": "explicit",
+        "year": 2015,
+        "releaseDate": "2015-08-14T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+        "genre": "pop",
+        "trackCount": 16,
+        "likesCount": 31434,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 2952500,
+            "name": "Melanie Martinez",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+              "prefix": "d24ea7ff.p.2952500/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 31588,
+            "name": "Atlantic Recording Corporation"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          24759912,
+          24759905,
+          24759907
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 16
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+    "derivedColors": {
+      "average": "#a48da4",
+      "waveText": "#fec1ff",
+      "miniPlayer": "#bfafbf",
+      "accent": "#a48da4"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/142001/50b9dcb4.a.2899652-3/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "57338339",
+    "realId": "57338339",
+    "title": "Teacher's Pet",
+    "contentWarning": "explicit",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [
+      "explicit",
+      "exclamationIcon:671a23afcec5646906723a52",
+      "descriptionText:67370c8e13b92b0a60256675"
+    ],
+    "storageDir": "",
+    "durationMs": 241890,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.8,
+      "tp": 2.05
+    },
+    "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 237.3,
+      "outStop": 238.6
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 2952500,
+        "name": "Melanie Martinez",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+          "prefix": "d24ea7ff.p.2952500/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 12234246,
+        "title": "K-12",
+        "metaType": "music",
+        "version": "After School – Deluxe Edition",
+        "contentWarning": "explicit",
+        "year": 2020,
+        "releaseDate": "2020-09-24T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/2355477/ddc887d4.a.12234246-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/2355477/ddc887d4.a.12234246-1/%%",
+        "genre": "pop",
+        "trackCount": 20,
+        "likesCount": 12917,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 2952500,
+            "name": "Melanie Martinez",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/103235/d24ea7ff.p.2952500/%%",
+              "prefix": "d24ea7ff.p.2952500/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16464214/d5fdc830.c.1015926/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 31588,
+            "name": "Atlantic Recording Corporation"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          57330570,
+          57338332,
+          57338339
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 11
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/2355477/ddc887d4.a.12234246-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/2355477/ddc887d4.a.12234246-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "68348384",
+    "realId": "68348384",
+    "title": "Utopia",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 209280,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.66,
+      "tp": 0.54
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 3.2,
+      "outStart": 204.7,
+      "outStop": 207.1
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6774682,
+        "name": "Miyagi & Andy Panda",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/16469857/70903ad0.p.6774682/%%",
+          "prefix": "70903ad0.p.6774682/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/17655650/a554a80b.c.965385/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 11322908,
+        "title": "YAMAKASI",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2020,
+        "releaseDate": "2020-07-17T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+        "genre": "rusrap",
+        "trackCount": 9,
+        "likesCount": 130000,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6774682,
+            "name": "Miyagi & Andy Panda",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/16469857/70903ad0.p.6774682/%%",
+              "prefix": "70903ad0.p.6774682/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/17655650/a554a80b.c.965385/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 1001411,
+            "name": "Hajime"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          68348390,
+          68348389
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 2
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+    "derivedColors": {
+      "average": "#999999",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#b7b7b7",
+      "accent": "#999999"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/2358262/410e8a7a.a.11322908-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "138624800",
+    "realId": "138624800",
+    "title": "Было видно",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 143560,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.16,
+      "tp": -0.24
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 1.5,
+      "outStart": 138.4,
+      "outStop": 142.7
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6988798,
+        "name": "LOVV66",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+          "prefix": "35a73a2b.p.6988798/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 36398552,
+        "title": "Barter 66",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2025,
+        "releaseDate": "2025-04-25T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/14651289/1520d79f.a.36398552-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/14651289/1520d79f.a.36398552-1/%%",
+        "genre": "rusrap",
+        "trackCount": 10,
+        "likesCount": 22480,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6988798,
+            "name": "LOVV66",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/17784780/35a73a2b.p.6988798/%%",
+              "prefix": "35a73a2b.p.6988798/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/18172800/4d65e180.c.992483/%%"
+            }
+          }
+        ],
+        "labels": [
+          {
+            "id": 4872025,
+            "name": "Lotus Music"
+          },
+          {
+            "id": 5921030,
+            "name": "under exclusive license to OVOKACHO"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          138624800,
+          138624806
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/14651289/1520d79f.a.36398552-1/%%",
+    "derivedColors": {
+      "average": "#2d0f0f",
+      "waveText": "#ffc1c1",
+      "miniPlayer": "#db9393",
+      "accent": "#cb6666"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/14651289/1520d79f.a.36398552-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "102585588",
+    "realId": "102585588",
+    "title": "Join Me (in Death)",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 218200,
+    "fileSize": 0,
+    "r128": {
+      "i": -7.66,
+      "tp": -0.97
+    },
+    "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 208.5,
+      "outStop": 212.1
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 6506111,
+        "name": "Avalanche Effect",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+          "prefix": "334aeeda.a.21795690-2"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 21795690,
+        "title": "Join Me (in Death)",
+        "type": "single",
+        "metaType": "music",
+        "year": 2022,
+        "releaseDate": "2022-04-01T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+        "genre": "rock",
+        "trackCount": 1,
+        "likesCount": 427,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 6506111,
+            "name": "Avalanche Effect",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+              "prefix": "334aeeda.a.21795690-2"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 1402204,
+            "name": "Avalanche Effect"
+          },
+          {
+            "id": 2096850,
+            "name": "Blood Blast Distribution"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+    "derivedColors": {
+      "average": "#20201c",
+      "waveText": "#e0e0e0",
+      "miniPlayer": "#bcbcb2",
+      "accent": "#a0a091"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/16508792/334aeeda.a.21795690-2/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "101927642",
+    "realId": "101927642",
+    "title": "Осень",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 233970,
+    "fileSize": 0,
+    "r128": {
+      "i": -14.17,
+      "tp": 0.01
+    },
+    "fade": {
+      "inStart": 0.2,
+      "inStop": 1.5,
+      "outStart": 229.7,
+      "outStop": 230.8
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 4941396,
+        "name": "Гусейн Манапов",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/10874616/a83701c3.a.29942453-1/%%",
+          "prefix": "a83701c3.a.29942453-1"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 21558859,
+        "title": "Осень",
+        "type": "single",
+        "metaType": "music",
+        "year": 2022,
+        "releaseDate": "2022-02-25T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/5234929/e91d710e.a.21558859-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/5234929/e91d710e.a.21558859-1/%%",
+        "genre": "shanson",
+        "trackCount": 1,
+        "likesCount": 407,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 4941396,
+            "name": "Гусейн Манапов",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/10874616/a83701c3.a.29942453-1/%%",
+              "prefix": "a83701c3.a.29942453-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 4299984,
+            "name": "Гусейн Манапов"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 1
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/5234929/e91d710e.a.21558859-1/%%",
+    "derivedColors": {
+      "average": "#7e6e4e",
+      "waveText": "#ffeac1",
+      "miniPlayer": "#c8bda6",
+      "accent": "#b1a181"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/5234929/e91d710e.a.21558859-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "688831",
+    "realId": "144075555",
+    "title": "Join Me (Razorblade Mix)",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 217990,
+    "fileSize": 0,
+    "r128": {
+      "i": -6.23,
+      "tp": 1.18
+    },
+    "fade": {
+      "inStart": 0.1,
+      "inStop": 1.5,
+      "outStart": 211.7,
+      "outStop": 215.7
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 48843,
+        "name": "HIM",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+          "prefix": "7dac6ed1.p.48843/"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 38684191,
+        "title": "Razorblade Romance",
+        "metaType": "music",
+        "year": 1999,
+        "releaseDate": "1999-11-15T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+        "genre": "gothicmetal",
+        "trackCount": 18,
+        "likesCount": 5572,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 48843,
+            "name": "HIM",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+              "prefix": "7dac6ed1.p.48843/"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 60405,
+            "name": "HIM"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          144075558,
+          144075555,
+          144075560
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 3
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+    "derivedColors": {
+      "average": "#af5878",
+      "waveText": "#ffc1d8",
+      "miniPlayer": "#d19eb0",
+      "accent": "#bd748f"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "substituted": {
+      "id": "688831",
+      "realId": "688831",
+      "title": "Join Me",
+      "version": "Razorblade Mix",
+      "available": false,
+      "availableForPremiumUsers": false,
+      "availableFullWithoutPermission": false,
+      "availableForOptions": [],
+      "disclaimers": [],
+      "storageDir": "",
+      "durationMs": 217990,
+      "fileSize": 0,
+      "r128": {
+        "i": -6.23,
+        "tp": 1.18
+      },
+      "fade": {
+        "inStart": 0.1,
+        "inStop": 1.5,
+        "outStart": 211.7,
+        "outStop": 215.7
+      },
+      "previewDurationMs": 30000,
+      "artists": [
+        {
+          "id": 48843,
+          "name": "HIM",
+          "various": false,
+          "composer": false,
+          "available": true,
+          "cover": {
+            "type": "from-artist-photos",
+            "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+            "prefix": "7dac6ed1.p.48843/"
+          },
+          "genres": [],
+          "disclaimers": []
+        }
+      ],
+      "albums": [
+        {
+          "id": 598056,
+          "title": "XX - Two Decades Of Love Metal",
+          "metaType": "music",
+          "contentWarning": "clean",
+          "year": 2012,
+          "releaseDate": "2012-10-26T00:00:00+04:00",
+          "coverUri": "avatars.yandex.net/get-music-content/63210/30c744ad.a.598056-1/%%",
+          "ogImage": "avatars.yandex.net/get-music-content/63210/30c744ad.a.598056-1/%%",
+          "genre": "gothicmetal",
+          "trackCount": 14,
+          "likesCount": 3040,
+          "recent": false,
+          "veryImportant": false,
+          "artists": [
+            {
+              "id": 48843,
+              "name": "HIM",
+              "various": false,
+              "composer": false,
+              "available": true,
+              "cover": {
+                "type": "from-artist-photos",
+                "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+                "prefix": "7dac6ed1.p.48843/"
+              },
+              "genres": [],
+              "disclaimers": []
+            }
+          ],
+          "labels": [
+            {
+              "id": 450415,
+              "name": "Sony Music Entertainment Finland"
+            }
+          ],
+          "available": true,
+          "availableForPremiumUsers": true,
+          "availableForOptions": [
+            "bookmate"
+          ],
+          "availableForMobile": true,
+          "availablePartially": false,
+          "bests": [
+            688831,
+            823771,
+            5436573
+          ],
+          "disclaimers": [],
+          "listeningFinished": false,
+          "trackPosition": {
+            "volume": 1,
+            "index": 2
+          }
+        }
+      ],
+      "coverUri": "avatars.yandex.net/get-music-content/63210/30c744ad.a.598056-1/%%",
+      "derivedColors": {
+        "average": "#184c62",
+        "waveText": "#c1edff",
+        "miniPlayer": "#8cc9e3",
+        "accent": "#5ab2d7"
+      },
+      "ogImage": "avatars.yandex.net/get-music-content/63210/30c744ad.a.598056-1/%%",
+      "lyricsAvailable": false,
+      "type": "music",
+      "rememberPosition": false,
+      "trackSharingFlag": "COVER_ONLY",
+      "trackSource": "OWN",
+      "specialAudioResources": [
+        "smart_preview"
+      ],
+      "error": "no-rights"
+    }
+  },
+  {
+    "id": "144075570",
+    "realId": "144075570",
+    "title": "Join Me (Live)",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 385740,
+    "fileSize": 0,
+    "r128": {
+      "i": -5.74,
+      "tp": 1.67
+    },
+    "fade": {
+      "inStart": 0.0,
+      "inStop": 2.5,
+      "outStart": 381.8,
+      "outStop": 385.7
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 48843,
+        "name": "HIM",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+          "prefix": "7dac6ed1.p.48843/"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 38684191,
+        "title": "Razorblade Romance",
+        "metaType": "music",
+        "year": 1999,
+        "releaseDate": "1999-11-15T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+        "genre": "gothicmetal",
+        "trackCount": 18,
+        "likesCount": 5572,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 48843,
+            "name": "HIM",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/63210/7dac6ed1.p.48843/%%",
+              "prefix": "7dac6ed1.p.48843/"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 60405,
+            "name": "HIM"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          144075558,
+          144075555,
+          144075560
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 18
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+    "derivedColors": {
+      "average": "#af5878",
+      "waveText": "#ffc1d8",
+      "miniPlayer": "#d19eb0",
+      "accent": "#bd748f"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/15682289/ddd97820.a.38684191-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "9473236",
+    "realId": "9473236",
+    "title": "Join Me in Death",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 226490,
+    "fileSize": 0,
+    "r128": {
+      "i": -9.01,
+      "tp": 0.44
+    },
+    "fade": {
+      "inStart": 2.2,
+      "inStop": 2.5,
+      "outStart": 214.1,
+      "outStop": 216.5
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 1473295,
+        "name": "The Hit Co.",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/33216/16cd3480.a.995376-1/%%",
+          "prefix": "16cd3480.a.995376-1"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 1004080,
+        "title": "The Contemporary Christian and Gospel Collection, Vol. 2",
+        "metaType": "music",
+        "year": 2013,
+        "releaseDate": "2013-01-29T00:00:00+04:00",
+        "coverUri": "avatars.yandex.net/get-music-content/63210/115b0cec.a.1004080-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/63210/115b0cec.a.1004080-1/%%",
+        "trackCount": 23,
+        "likesCount": 33,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 1473295,
+            "name": "The Hit Co.",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/33216/16cd3480.a.995376-1/%%",
+              "prefix": "16cd3480.a.995376-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 17624,
+            "name": "PLANET MUSIC"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          9473236,
+          9473256,
+          9473246
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 17
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/63210/115b0cec.a.1004080-1/%%",
+    "derivedColors": {
+      "average": "#d65b7a",
+      "waveText": "#ffc1d1",
+      "miniPlayer": "#f17d9a",
+      "accent": "#eb466f"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/63210/115b0cec.a.1004080-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": false
+    },
+    "trackSource": "OWN"
+  },
+  {
+    "id": "2905157",
+    "realId": "2905157",
+    "title": "Complicated",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 247780,
+    "fileSize": 0,
+    "r128": {
+      "i": -9.73,
+      "tp": 1.44
+    },
+    "fade": {
+      "inStart": 0.5,
+      "inStop": 1.5,
+      "outStart": 238.8,
+      "outStop": 241.8
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 601500,
+        "name": "Avril Lavigne Tribute",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-album-cover",
+          "uri": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+          "prefix": "5587eae6.a.311618-1"
+        },
+        "genres": [],
+        "disclaimers": []
+      }
+    ],
+    "albums": [
+      {
+        "id": 311618,
+        "title": "A Tribute To Avril Lavigne",
+        "metaType": "music",
+        "year": 2007,
+        "releaseDate": "2007-01-01T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+        "genre": "rock",
+        "trackCount": 10,
+        "likesCount": 305,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 601500,
+            "name": "Avril Lavigne Tribute",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+              "prefix": "5587eae6.a.311618-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 484518,
+            "name": "Tributized"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          2905151,
+          2905157
+        ],
+        "disclaimers": [],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 3
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+    "derivedColors": {
+      "average": "#291321",
+      "waveText": "#ffc1e7",
+      "miniPlayer": "#d19dbd",
+      "accent": "#bd74a1"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/38044/5587eae6.a.311618-1/%%",
+    "lyricsAvailable": false,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": false,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ]
+  },
+  {
+    "id": "20513354",
+    "realId": "20513354",
+    "title": "The Heart Wants What It Wants",
+    "major": {
+      "id": 0,
+      "name": "-"
+    },
+    "available": true,
+    "availableForPremiumUsers": true,
+    "availableFullWithoutPermission": false,
+    "availableForOptions": [
+      "bookmate"
+    ],
+    "disclaimers": [],
+    "storageDir": "",
+    "durationMs": 227360,
+    "fileSize": 0,
+    "r128": {
+      "i": -8.06,
+      "tp": 1.41
+    },
+    "fade": {
+      "inStart": 0.6,
+      "inStop": 5.6,
+      "outStart": 218.5,
+      "outStop": 223.5
+    },
+    "previewDurationMs": 30000,
+    "artists": [
+      {
+        "id": 110143,
+        "name": "Selena Gomez",
+        "various": false,
+        "composer": false,
+        "available": true,
+        "cover": {
+          "type": "from-artist-photos",
+          "uri": "avatars.yandex.net/get-music-content/13449652/b88186d5.p.110143/%%",
+          "prefix": "b88186d5.p.110143/"
+        },
+        "genres": [],
+        "disclaimers": [],
+        "cutoutCover": {
+          "uri": "avatars.yandex.net/get-music-content/16406615/0c571357.c.969443/%%"
+        }
+      }
+    ],
+    "albums": [
+      {
+        "id": 17534715,
+        "title": "Love You Like A Love Song, Come & Get It, and More",
+        "metaType": "music",
+        "contentWarning": "explicit",
+        "year": 2021,
+        "releaseDate": "2021-08-20T00:00:00+03:00",
+        "coverUri": "avatars.yandex.net/get-music-content/4399834/77167a76.a.17534715-1/%%",
+        "ogImage": "avatars.yandex.net/get-music-content/4399834/77167a76.a.17534715-1/%%",
+        "genre": "pop",
+        "trackCount": 8,
+        "likesCount": 2128,
+        "recent": false,
+        "veryImportant": false,
+        "artists": [
+          {
+            "id": 110143,
+            "name": "Selena Gomez",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-artist-photos",
+              "uri": "avatars.yandex.net/get-music-content/13449652/b88186d5.p.110143/%%",
+              "prefix": "b88186d5.p.110143/"
+            },
+            "genres": [],
+            "disclaimers": [],
+            "cutoutCover": {
+              "uri": "avatars.yandex.net/get-music-content/16406615/0c571357.c.969443/%%"
+            }
+          },
+          {
+            "id": 157570,
+            "name": "Selena Gomez & the Scene",
+            "various": false,
+            "composer": false,
+            "available": true,
+            "cover": {
+              "type": "from-album-cover",
+              "uri": "avatars.yandex.net/get-music-content/28589/e69e802f.a.297533-1/%%",
+              "prefix": "e69e802f.a.297533-1"
+            },
+            "genres": [],
+            "disclaimers": []
+          }
+        ],
+        "labels": [
+          {
+            "id": 448618,
+            "name": "universal music publishing"
+          }
+        ],
+        "available": true,
+        "availableForPremiumUsers": true,
+        "availableForOptions": [
+          "bookmate"
+        ],
+        "availableForMobile": true,
+        "availablePartially": false,
+        "bests": [
+          2285637,
+          10190498
+        ],
+        "disclaimers": [
+          "explicit",
+          "exclamationIcon:671a23afcec5646906723a52",
+          "descriptionText:67370c8e13b92b0a60256675"
+        ],
+        "listeningFinished": false,
+        "trackPosition": {
+          "volume": 1,
+          "index": 3
+        }
+      }
+    ],
+    "coverUri": "avatars.yandex.net/get-music-content/4399834/77167a76.a.17534715-1/%%",
+    "derivedColors": {
+      "average": "#5f5070",
+      "waveText": "#e0c1ff",
+      "miniPlayer": "#b7abc3",
+      "accent": "#9888a9"
+    },
+    "ogImage": "avatars.yandex.net/get-music-content/4399834/77167a76.a.17534715-1/%%",
+    "lyricsAvailable": true,
+    "type": "music",
+    "rememberPosition": false,
+    "trackSharingFlag": "COVER_ONLY",
+    "lyricsInfo": {
+      "hasAvailableSyncLyrics": true,
+      "hasAvailableTextLyrics": true
+    },
+    "trackSource": "OWN",
+    "specialAudioResources": [
+      "smart_preview"
+    ],
+    "clipIds": [
+      1799
+    ]
+  }
+]
