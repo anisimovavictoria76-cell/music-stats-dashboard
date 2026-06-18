@@ -20,7 +20,7 @@
             padding: 20px;
         }
         .container {
-            max-width: 1200px;
+            max-width: 1000px;
             margin: 0 auto;
             background: white;
             border-radius: 20px;
@@ -62,17 +62,12 @@
             font-size: 0.9em;
             margin-top: 5px;
         }
-        .charts-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-            margin-top: 20px;
-        }
         .chart-container {
             background: #f8f9fa;
             padding: 20px;
             border-radius: 12px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-top: 20px;
         }
         .chart-container h2 {
             text-align: center;
@@ -82,24 +77,24 @@
         }
         .chart-wrapper {
             position: relative;
-            height: 350px;
+            height: 400px;
         }
         @media (max-width: 768px) {
-            .charts-grid {
-                grid-template-columns: 1fr;
-            }
             h1 {
                 font-size: 1.8em;
+            }
+            .chart-wrapper {
+                height: 300px;
             }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1> Моя музыкальная статистика</h1>
+        <h1>Моя музыкальная статистика</h1>
         <p class="subtitle">Анализ треков, которые мне нравятся</p>
 
-        <!-- Карточки со статистикой -->
+        <!-- Карточки со статистикой (ТОЛЬКО 3) -->
         <div class="stats-grid">
             <div class="stat-card">
                 <div class="number">{{ stats.total_tracks }}</div>
@@ -110,24 +105,17 @@
                 <div class="label">Топ исполнителей</div>
             </div>
             <div class="stat-card">
-                <div class="number">{{ stats.top_songs|length }}</div>
-                <div class="label">Топ треков</div>
-            </div>
-            <div class="stat-card">
                 <div class="number">{{ stats.top_artists[0][1] if stats.top_artists else 0 }}</div>
                 <div class="label">Любимый исполнитель</div>
             </div>
         </div>
 
-        <!-- Графики -->
-        <div class="charts-grid">
-            <div class="chart-container">
-                <h2> Топ-10 исполнителей</h2>
-                <div class="chart-wrapper">
-                    <canvas id="artistsChart"></canvas>
-                </div>
+        <!-- График исполнителей -->
+        <div class="chart-container">
+            <h2>Топ-10 исполнителей</h2>
+            <div class="chart-wrapper">
+                <canvas id="artistsChart"></canvas>
             </div>
-            
         </div>
     </div>
 
@@ -135,7 +123,7 @@
         // Данные из Python передаем в JavaScript
         const stats = {{ stats|tojson }};
 
-        // 1. График исполнителей
+        // График исполнителей
         const artistsCtx = document.getElementById('artistsChart').getContext('2d');
         new Chart(artistsCtx, {
             type: 'bar',
@@ -156,39 +144,12 @@
                 responsive: true,
                 maintainAspectRatio: false,
                 plugins: {
-                    legend: { display: false }
-                },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        ticks: { stepSize: 1 }
+                    legend: { display: false },
+                    title: {
+                        display: true,
+                        text: 'Количество треков у каждого исполнителя',
+                        color: '#666'
                     }
-                }
-            }
-        });
-
-        // 2. График треков
-        const songsCtx = document.getElementById('songsChart').getContext('2d');
-        new Chart(songsCtx, {
-            type: 'bar',
-            data: {
-                labels: stats.top_songs.map(item => item[0]),
-                datasets: [{
-                    label: 'Количество прослушиваний',
-                    data: stats.top_songs.map(item => item[1]),
-                    backgroundColor: [
-                        '#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4',
-                        '#FFEAA7', '#DDA0DD', '#FF9FF3', '#54A0FF',
-                        '#5F27CD', '#F368E0'
-                    ],
-                    borderRadius: 8,
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: { display: false }
                 },
                 scales: {
                     y: {
